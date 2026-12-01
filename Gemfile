@@ -12,7 +12,9 @@ gem 'fugit' # Temporal mail filters
 gem 'tilt' # daily-brief cronjob
 gem 'kamal'
 gem 'maid'
+gem 'icalendar' # Trmnl-pusher
 gem 'nokogiri'
 gem 'did_you_mean'
 gem 'bundler'
 gem 'ruby-dbus'
+gem 'minitest'
